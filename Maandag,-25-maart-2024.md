@@ -72,7 +72,7 @@ We willen de sprekers een eigen illustratie geven en die krijgen waarschijnlijk 
 
 ### Eerste prototype
 
-<img width="780" alt="Scherm­afbeelding 2024-03-25 om 14 30 59" src="https://github.com/lynnwolters/css-day-hackathon/assets/47858242/d17f0751-f802-4fae-a98c-c5eddeba2645">
+<img width="650" alt="Scherm­afbeelding 2024-03-25 om 14 44 43" src="https://github.com/lynnwolters/css-day-hackathon/assets/47858242/64cf8ed7-5d29-4fb0-91fd-cc2dd183ace4">
 
 ## Feedback concept en ontwerp
 
