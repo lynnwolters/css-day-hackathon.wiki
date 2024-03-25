@@ -1,4 +1,4 @@
-## Analysing data + brainstorming about concepts
+## Data analyseren + brainstormen en concepten bedenken
 
 We hebben alle vier de minor Information Design succesvol afgerond dus dat is erg mooi meegenomen. We gaan daarom de aanpak van wat we daar hebben geleerd aanhouden. Onze eerste stap was het analyseren van de data en kijken of we daar leuke en interessante vragen uit konden halen. Er kwamen al gelijk wat ideeën bij ons op maar vaak waren ze niet interessant genoeg om daar een visualisatie over te maken, een paar van die ideeën waren:
 
@@ -21,7 +21,7 @@ Met een vooral visuele applicatie + tekst en uitleg waarbij je middels een demo 
 
 ### Focus: welke data gebruiken we daarvoor en welke niet?
 
-#### Uit bestand
+#### Uit PDF
 
 - Jaar
 - Colorscheme
@@ -44,4 +44,4 @@ Met een vooral visuele applicatie + tekst en uitleg waarbij je middels een demo 
 - 2023: Container Queries - Miriam Suzanne
 - 2024: Accessibility and CSS - Sara Soueidan
 
-## Sketching
+## Schetsen
