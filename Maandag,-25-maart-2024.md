@@ -19,7 +19,7 @@ Wij willen laten zien wat de meest invloedrijke CSS ontwikkelingen door de jaren
 
 Met een vooral visuele applicatie + tekst en uitleg waarbij je middels een demo gaat leren over de desbetreffende CSS technieken + link naar de bijhorende talks.
 
-### Focus: welke data gebruiken we daarvoor en welke niet?
+### Focus: welke data gebruiken we daarvoor en welke niet? (Variablen)
 
 #### Uit PDF
 
@@ -51,6 +51,16 @@ Met een vooral visuele applicatie + tekst en uitleg waarbij je middels een demo 
 - Klikken op link en naar volgende pagina gaan voor desbetreffende demo
 - Einde van demo de bijhorende CSS Day video
 - Inhoudsopgave wordt verkleind als je naar demo pagina gaat, schuift naar linksboven op de pagina, demo waar je in zit wordt gehighlight en de andere demo's opacity .2, als je eroverheen hovert krijgt die de kleur die bij dat jaar hoort en kan je er naar toe door erop te klikken
+
+## Mogelijke attributen voor variablen
+
+- Jaar (tekst, positie)
+- Colorscheme (kleur)
+- Link naar CSS Day (tekst)
+- Naam van speaker (tekst, icoon (foto))
+- Titel van talk (tekst)
+- Link naar talk (tekst)
+- Invloedrijkste onderwerp per jaar: (grootte, positie, kleur)
 
 ## Schetsen
 
