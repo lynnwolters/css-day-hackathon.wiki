@@ -56,10 +56,10 @@ Met een vooral visuele applicatie + tekst en uitleg waarbij je middels een demo 
 
 - Jaar (tekst, positie)
 - Colorscheme (kleur)
-- Link naar CSS Day (tekst)
+- Link naar CSS Day (tekst, icoon)
 - Naam van speaker (tekst, icoon (foto))
 - Titel van talk (tekst)
-- Link naar talk (tekst)
+- Link naar talk (tekst, icoon)
 - Invloedrijkste onderwerp per jaar: (grootte, positie, kleur)
 
 ## Schetsen
