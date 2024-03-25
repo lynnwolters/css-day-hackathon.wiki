@@ -44,4 +44,16 @@ Met een vooral visuele applicatie + tekst en uitleg waarbij je middels een demo 
 - 2023: Container Queries - Miriam Suzanne
 - 2024: Accessibility and CSS - Sara Soueidan
 
+## Brainstormen design
+
+- Werken met CSS Day kleuren van elk jaar
+- Speelse inhoudsopgave om tussen onderwerpen te navigeren
+- Klikken op link en naar volgende pagina gaan voor desbetreffende demo
+- Einde van demo de bijhorende CSS Day video
+- Inhoudsopgave wordt verkleind als je naar demo pagina gaat, schuift naar linksboven op de pagina, demo waar je in zit wordt gehighlight en de andere demo's opacity .2, als je eroverheen hovert krijgt die de kleur die bij dat jaar hoort en kan je er naar toe door erop te klikken
+
 ## Schetsen
+
+![IMG_2232](https://github.com/lynnwolters/css-day-hackathon/assets/47858242/f070601a-5280-4fc7-b159-cfc67c1bd3c0)
+
+## Prototypen
