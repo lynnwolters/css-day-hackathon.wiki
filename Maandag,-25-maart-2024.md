@@ -73,3 +73,9 @@ We willen de sprekers een eigen illustratie geven en die krijgen waarschijnlijk 
 ### Eerste prototype
 
 <img width="780" alt="Scherm­afbeelding 2024-03-25 om 14 30 59" src="https://github.com/lynnwolters/css-day-hackathon/assets/47858242/d17f0751-f802-4fae-a98c-c5eddeba2645">
+
+## Feedback concept en ontwerp
+
+### Krein
+
+Leuk idee maar na 2022 kan je eigenlijk niet één onderwerp kiezen omdat heel veel onderwerpen belangrijk zijn. Wij hebben als 'oplossing' bedacht om dan meerdere poppetjes in één poppetje te stoppen. 
