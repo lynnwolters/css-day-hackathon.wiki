@@ -78,4 +78,4 @@ We willen de sprekers een eigen illustratie geven en die krijgen waarschijnlijk 
 
 ### Krein
 
-Leuk idee maar na 2022 kan je eigenlijk niet één onderwerp kiezen omdat heel veel onderwerpen belangrijk zijn. Wij hebben als 'oplossing' bedacht om dan meerdere poppetjes in één poppetje te stoppen. 
+Leuk idee maar na 2022 kan je eigenlijk niet één onderwerp kiezen omdat heel veel onderwerpen belangrijk zijn. Wij hadden als 'oplossing' bedacht om dan meerdere poppetjes in één poppetje te stoppen maar kwamen er al snel achter dat dat erg moeilijk coderen is. Daarnaast zou dit problemen opleveren met het navigeren op de demo pagina. Nu hebben we bedacht dat als een jaar meerdere onmisbare talks heeft dat we die op dezelfde demo pagina zetten en dat een demo pagina dus eigenlijk voor een jaar staat in plaats van voor één spreker.
