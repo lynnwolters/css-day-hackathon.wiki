@@ -1,1 +1,1 @@
-Welcome to the css-day-hackathon wiki!
+Welkom bij onze css-day-hackathon wiki!
