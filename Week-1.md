@@ -21,24 +21,27 @@ Met een vooral visuele applicatie + tekst en uitleg waarbij je middels een demo 
 
 ### Focus: welke data gebruiken we daarvoor en welke niet?
 
+#### Uit bestand
+
 - Jaar
 - Colorscheme
 - Link naar CSS Day
 - Naam van speaker
 - Titel van talk
 - Link naar talk
+- Invloedrijkste onderwerp per jaar: 
 
-#### Lijst invloedrijkste CSS talks per jaar
+#### Invloedrijkste onderwerp per jaar
 
-- 2013: Mediaqueries
-- 2014: Responsive design
-- 2015: Flexbox
-- 2016: Color
-- 2017: Grid
-- 2018: SVG filters / effecten
-- 2019: Kracht van CSS
-- 2022: CSS variablen
-- 2023: Container queries
-- 2024: Accessibility
+- 2013: Media Queries - Daniel Glazman
+- 2014: Responsive Design - Ethan Marcotte
+- 2015: Flexbox - Zoe Mickley Gillenwater
+- 2016: CSS4 Color - Chris Lilley
+- 2017: Grid Layout - Rachel Andrew
+- 2018: SVG Filters - Sara Soueidan
+- 2019: Refactoring (the way we talk about) CSS - Rachel Andrew
+- 2022: CSS Variables - Lea Verou
+- 2023: Container Queries - Miriam Suzanne
+- 2024: Accessibility and CSS - Sara Soueidan
 
 ## Sketching
