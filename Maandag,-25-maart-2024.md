@@ -57,7 +57,7 @@ Met een vooral visuele applicatie + tekst en uitleg waarbij je middels een demo 
 - Jaar (tekst, positie)
 - Colorscheme (kleur)
 - Link naar CSS Day (tekst, icoon)
-- Naam van speaker (tekst, icoon (foto))
+- Naam van speaker (tekst, icoon (foto, illustratie))
 - Titel van talk (tekst)
 - Link naar talk (tekst, icoon)
 - Invloedrijkste onderwerp per jaar: (grootte, positie, kleur)
@@ -67,3 +67,7 @@ Met een vooral visuele applicatie + tekst en uitleg waarbij je middels een demo 
 ![IMG_2232](https://github.com/lynnwolters/css-day-hackathon/assets/47858242/f070601a-5280-4fc7-b159-cfc67c1bd3c0)
 
 ## Prototypen
+
+### Eerste prototype
+
+<img width="780" alt="Scherm­afbeelding 2024-03-25 om 14 30 59" src="https://github.com/lynnwolters/css-day-hackathon/assets/47858242/d17f0751-f802-4fae-a98c-c5eddeba2645">
