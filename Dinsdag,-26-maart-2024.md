@@ -3,7 +3,7 @@ Na de feedback van Krein te hebben gekregen, zijn we met de oplossing gekomen om
 ### De oplossing
 We besloten na lang en hard nadenken om niet de meest invloedrijke talks uit te lichten, maar de populairste per jaar. Dit bepalen we door het aantal views op de youtube filmpjes van de talks. Zie het als een soort uitzending gemist, maar dan cssday gemist. Je krijgt een overzicht van alle jaren en kan van elk jaar het populairste onderwerp terugzien en je kan er gelijk ook van leren.
 
-##Bezigheden
+## Bezigheden
 ### Het design
 De dinsdag stond in het teken van het designen van ons product. Het is essentieel dat er een goed design klaar ligt zodat de developing daarna zo vlekkeloos mogelijk kan verlopen. Dit werd voornamelijk gedaan door Lisa en Eefje, ze werkten aan een design voor desktop, tablet en mobile.
 
